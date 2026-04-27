@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Tetee 💗</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* خلفية متدرجة ثابتة وهادئة */
+    background: linear-gradient(135deg, #ffffff 0%, #ffd6e7 50%, #b3dcff 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* حاوية الرسالة "الورقة" */
+.paper {
+    width: 85%;
+    max-width: 600px;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(15px); /* تأثير الزجاج الضبابي */
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    margin-bottom: 40px;
+    margin-top: 40px; /* مسافة من الأعلى */
+}
+
+h3 {
+    text-align: center;
+    color: #ff85a2;
+    font-family: 'Georgia', serif;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    margin-top: 0;
+}
+
+#msg {
+    line-height: 1.8;
+    color: #444;
+    font-size: 1.1rem;
+}
+
+/* تنسيق الفقرات لتبدو ثابتة */
+#msg p {
+    margin-bottom: 20px;
+    opacity: 1; /* ظاهرة تماماً */
+    transform: none; /* بدون تحريك */
+}
+
+/* قسم البصمة */
+.fingerprint-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.fingerprint {
+    width: 70px;
+    height: 70px;
+    background: #ffb7c5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(255, 183, 197, 0.6);
+    transition: transform 0.3s;
+    font-size: 30px;
+}
+
+.fingerprint:hover {
+    transform: scale(1.1);
+}
+
+/* تنسيق النافذة المنبثقة (Popup) */
+.popup-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none; /* مخفية في البداية */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    width: 85%;
+    max-width: 350px;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+.close {
+    position: absolute;
+    top: 15px; left: 15px;
+    cursor: pointer;
+    color: #999;
+    font-weight: bold;
+}
+
+button {
+    margin: 10px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#noBtn { background: #ffeded; color: #ff6b6b; border: 1px solid #ff6b6b; }
+#yesBtn { background: #4da6ff; color: white; display: none; }
+
+#final {
+    margin-top: 20px;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="paper">
+    <h3>To my Tetee 💗</h3>
+    <div id="msg">
+        <p>3 years with you… and honestly, it still feels like the beginning 🤍✨</p>
+        <p>I don’t even know how to put into words what these three years mean to me.</p>
+        <p>You’re not just my best friend—you’re my safe place, my comfort, my home in a person.</p>
+        <p>You’ve seen every version of me, the good, the bad, the messy, the confused… and you stayed.</p>
+        <p>You always stay. And that alone means more than anything I could ever say.</p>
+        <p>We’ve been through so much together—so many laughs, tears, late-night talks, random moments that no one else would understand but us.</p>
+        <p>Every memory with you is a piece of my heart, and I wouldn’t trade a single one of them for the world.</p>
+        <p>You made the hard days softer and the happy days even brighter just by being there.</p>
+        <p>Thank you for being patient with me, for understanding me even when I can’t explain myself, for listening, for caring, for loving me the way you do.</p>
+        <p>Thank you for every little thing you’ve done, even the things you don’t realize meant everything to me.</p>
+        <p>Three years… and I still choose you.</p>
+        <p>I still need you. I still love you just as much—if not more.</p>
+        <p>And no matter what happens, where life takes us, or how things change, one thing will always stay the same: you’ll always have me, just like I’ll always have you.</p>
+        <p>You’re not just my best friend… you’re my person, my constant, my forever favorite 🤍</p>
+        <p>Here’s to us, to everything we’ve been through, and to all the years still waiting for us.</p>
+        <p>I love you endlessly 💗</p>
+        <p>My Tetee, my Minnie in Yoonmin, my beautiful and best thing in everything 🥹💗</p>
+        <p>٣ سنين معاكي… ولسه حاسة إنها لسه البداية 🤍✨</p>
+
+        <p>بجد مش عارفة أوصف التلات سنين دول يعني إيه بالنسبالي.</p>
+        <p>إنتِ مش بس صحبتي، إنتِ مكاني الآمن، وراحتي، وبيتي اللي بلاقيه في شخص.</p>
+        <p>شوفتي كل نسخة مني—الحلوة، الوحشة، المخبّطة، والتايهة… وفضلتي.</p>
+        <p>دايمًا بتفضلي. وده لوحده معناه عندي كل حاجة.</p>
+
+        <p>عدّينا بحاجات كتير سوا—ضحك، عياط، كلام بالساعات لحد الفجر، ومواقف عشوائية محدش يفهمها غيرنا بس.</p>
+        <p>كل ذكرى بينا جزء من قلبي، وممكنش أستغنى عن ولا لحظة فيهم.</p>
+        <p>إنتي خليتي الأيام الصعبة أهون، والحلوة أحلى بوجودك.</p>
+
+        <p>شكرًا إنك صبورة معايا، وإنك فاهماني حتى لما بعجز أشرح نفسي، وإنك بتسمعيني وتهتمي وتحبيني بالطريقة اللي بتعمليها.</p>
+        <p>شكرًا على كل حاجة صغيرة عملتيها—even الحاجات اللي إنتِ مش واخدة بالك إنها كانت بالنسبالي كل حاجة.</p>
+
+        <p>٣ سنين… ولسه بختارك.</p>
+        <p>ولسه محتاجاكي. ولسه بحبك بنفس القوة—ويمكن أكتر.</p>
+        <p>ومهما الدنيا خدتنا فين، أو إيه اللي ممكن يتغير، في حاجة واحدة عمرها ما هتتغير: إنتِ دايمًا ليا، وأنا دايمًا ليكي.</p>
+
+        <p>إنتِ مش بس صحبتي… إنتِ شخصي، وثباتي، وأقرب حاجة لقلبي دايمًا 🤍</p>
+
+        <p>لينا، لكل اللي عدّى بينا، ولكل السنين الجاية اللي مستنيانا…<br>
+        بحبك بلا نهاية 🥹💗</p>
+    </div>
+</div>
+
+<div class="fingerprint-section">
+    <p style="color: #888; font-size: 0.9rem;">Sign the promise here</p>
+    <div class="fingerprint" onclick="openPopup()">👆🏼</div>
+</div>
+
+<div class="popup-bg" id="popupBg">
+    <div class="popup">
+        <div class="close" onclick="closePopup()">✕</div>
+        <p style="font-weight: bold; font-size: 1.1rem;">Should we end our relationship? 💔</p>
+        
+        <button id="noBtn" onclick="showYes()">No</button>
+        <button id="yesBtn" onclick="finalMsg()">Yes</button>
+
+        <div id="final"></div>
+    </div>
+</div>
+
+<script>
+/* دوال الـ JavaScript للتحكم في الـ Popup فقط */
+
+function openPopup(){
+    document.getElementById("popupBg").style.display="flex";
+}
+
+function closePopup(){
+    document.getElementById("popupBg").style.display="none";
+    // إعادة تعيين محتوى الـ popup عند إغلاقه
+    document.getElementById("yesBtn").style.display="none";
+    document.getElementById("final").innerHTML = "";
+}
+
+function showYes(){
+    document.getElementById("yesBtn").style.display="inline-block";
+}
+
+function finalMsg(){
+    document.getElementById("final").innerHTML = `
+        <br><b>Just kidding 😭💗</b><br><br>
+        This is your silent promise… 2026 → 2027 💫<br><br>
+        Signed with your heart… no take backs, honey sorry I'm not sorry 😭🙏🏽
+    `;
+}
+</script>
+
+</body>
+</html>
